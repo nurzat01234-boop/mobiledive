@@ -1,0 +1,33 @@
+{
+  "name": "mobiledive",
+  "version": "0.1.0",
+  "description": "Developer-first Android GUI control, crash log debugging, and zero-token skill distillation MCP server for Claude Code, OpenAI Codex, and DeepSeek Harness.",
+  "type": "module",
+  "bin": {
+    "mobiledive": "./dist/mobiledive.mjs"
+  },
+  "files": [
+    "dist/mobiledive.mjs",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "serve": "node ./dist/mobiledive.mjs serve",
+    "serve:http": "node ./dist/mobiledive.mjs serve --transport http --port 8765",
+    "doctor": "node ./dist/mobiledive.mjs doctor",
+    "test": "node --test ./test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "fast-xml-parser": "^5.2.0",
+    "smol-toml": "^1.3.3",
+    "yaml": "^2.7.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "license": "MIT"
+}
